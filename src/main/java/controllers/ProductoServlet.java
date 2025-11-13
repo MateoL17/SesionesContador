@@ -53,6 +53,7 @@ public class ProductoServlet extends HttpServlet {
             out.println("<th>tipo</th>");
             if(usernameOptional.isPresent()) {
                 out.println("<th>precio</th>");
+                out.println("<th>Opciones</th>");
             }
             out.println("</tr>");
             productos.forEach(p -> {
@@ -62,6 +63,11 @@ public class ProductoServlet extends HttpServlet {
                 out.println("<td>" + p.getTipo() + "</td>");
                 if(usernameOptional.isPresent()) {
                     out.println("<td>" + p.getPrecio() + "</td>");
+                    out.println("<td><a href=\""
+                            + req.getContextPath()
+                            + "/agregar-carro?id="
+                            + p.getIdProducto()
+                            + "\">Agregar Producto al carrito</a></td>");
                 }
                 out.println("</tr>");
             });

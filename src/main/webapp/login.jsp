@@ -4,7 +4,11 @@
   Date: 10/11/2025
   Time: 10:14
 --%>
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ page contentType="text/html;charset=UTF-8" language="java" import="models"%>
+<%---Traemos la sesion Scriplet---%>
+<%
+
+%>
 <%---Creación del formulario---%>
 <html>
 <head>

@@ -1,5 +1,5 @@
 package services;
-/**
+/*
  * Interfaz para servicios de autenticación
  * Define el contrato para obtener el nombre de usuario
  * Autor: ITQ

@@ -1,5 +1,5 @@
 package services;
-/**
+/*
  * Implementación del servicio de login usando sesiones HTTP
  * Gestiona la autenticación basada en sesiones
  * Autor: ITQ
